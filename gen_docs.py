@@ -108,13 +108,10 @@ def main(src_dir, output_dir, dir):
         // @ts-check
         import {{ defineConfig }} from 'astro/config';
         import starlight from '@astrojs/starlight';
-        import node from '@astrojs/node';
 
         export default defineConfig({{
-        output: 'server',
-        adapter: node({{
-            mode: 'standalone'
-        }}),
+        output: 'static',
+        site: 'https://docs.frc5113.com',
         integrations: [
             starlight({{
             title: 'LemonLib documentation',

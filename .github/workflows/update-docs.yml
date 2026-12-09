@@ -4,6 +4,9 @@ on:
   push:
     paths:
       - 'lemonlib/**'
+      - 'gen_docs.py'
+      - '.github/workflows/update-docs.yml'
+  workflow_dispatch:
 
 jobs:
   sync-docs:
